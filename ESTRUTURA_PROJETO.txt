@@ -1,0 +1,52 @@
+ESTRUTURA DO REPOSITÓRIO SHIPONE LEADER CENTER
+==============================================
+
+shipone-leader-center/
+├── .gitignore              # Arquivo de exclusões do Git
+├── README.md               # Documentação principal do projeto
+├── docker-compose.yml      # Orquestração dos serviços Docker
+├── frontend-web/           # Aplicação React (Frontend)
+│   ├── src/
+│   │   ├── App.js         # Componente principal React
+│   │   └── index.js       # Ponto de entrada da aplicação
+│   ├── public/
+│   │   └── index.html     # Template HTML base
+│   ├── package.json       # Dependências e scripts Node.js
+│   └── Dockerfile         # Container do frontend
+├── backend/                # API Flask (Backend)
+│   ├── app.py             # Aplicação principal Flask
+│   ├── routes.py          # Definição das rotas da API
+│   ├── models.py          # Integração com modelos ML
+│   ├── requirements.txt   # Dependências Python
+│   └── Dockerfile         # Container do backend
+└── ml/                     # Módulo Machine Learning
+    ├── model.py           # Classes e funções ML
+    ├── train.py           # Script de treinamento
+    ├── predict.py         # Script de predição
+    ├── requirements.txt   # Dependências ML específicas
+    └── Dockerfile         # Container do serviço ML
+
+SERVIÇOS DOCKER:
+================
+- frontend (React)     : porta 3000
+- backend (Flask)      : porta 5000  
+- ml-service (Python)  : porta 8000
+- redis (Cache)        : porta 6379
+- postgres (Database)  : porta 5432
+
+COMANDOS PRINCIPAIS:
+===================
+1. Iniciar projeto: docker-compose up --build
+2. Parar projeto: docker-compose down
+3. Ver logs: docker-compose logs -f
+4. Testar API: curl http://localhost:5000/health
+
+PRONTO PARA GITHUB:
+==================
+✅ Estrutura organizada
+✅ Dockerfiles configurados
+✅ Docker-compose simplificado
+✅ README.md atualizado
+✅ .gitignore configurado
+✅ Nomes sem espaços/acentos
+✅ Boas práticas seguidas
